@@ -1,0 +1,57 @@
+# Build output
+build/
+out/
+cmake-build-*/
+install/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.cmake.user
+
+# Conan
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+CMakeUserPresets.json
+
+# Compiled objects / binaries / libs
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.recipe
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.vcxproj.user
+*.suo
+*.sln.docstates
+
+# Qt
+*.moc
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+Makefile*
+
+# Misc
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
